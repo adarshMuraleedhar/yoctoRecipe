@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <unistd.h>  // For usleep()
 #include <stdlib.h>  // For exit()
-#include "custom.h"
+#include "custommsg.h"
 
 int main() {
  #if ENABLE_LOADING
